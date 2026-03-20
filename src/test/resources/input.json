@@ -1,0 +1,87 @@
+{
+  "employees": [
+    {
+      "id": "103",
+      "firstName": "Peter",
+      "lastName": "Jones",
+      "email": "peter.j@example.com",
+      "department": "Sales",
+      "salary": 65000,
+      "isActive": false
+    },
+    {
+      "id": "12",
+      "firstName": "Hayat",
+      "lastName": "Basha",
+      "email": "basha52@gmail.com",
+      "department": "QA",
+      "salary": 83000,
+      "active": true
+    },
+    {
+      "id": "121",
+      "firstName": null,
+      "lastName": "Basha",
+      "email": "basha52@gmail.com",
+      "department": "QA",
+      "salary": 83000,
+      "active": true
+    },
+    {
+      "id": "11",
+      "firstName": "Hay",
+      "lastName": "Baha",
+      "email": "basha52@gmail.com",
+      "department": "QA",
+      "salary": 83050,
+      "active": true
+    },
+    {
+      "id": "101",
+      "firstName": "Ha",
+      "lastName": "Baa",
+      "email": "bash52@gmail.com",
+      "department": "QA",
+      "salary": 80550,
+      "active": true,
+      "isActive": true
+    },
+    {
+      "id": "1",
+      "firstName": "Ha",
+      "lastName": "Baa",
+      "email": "bash52@gmail.com",
+      "department": "QA",
+      "salary": 80550,
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "firstName": "Ha",
+      "lastName": "Baa",
+      "email": "bash52@gmail.com",
+      "department": "QA",
+      "salary": 80550,
+      "isActive": true
+    },
+    {
+      "id": "ee8cc7d7-5dd8-4124-a3eb-79d2665f1e25",
+      "firstName": "Jamie",
+      "lastName": "Weatherfield",
+      "email": "jane.smith@example.com",
+      "department": "Marketing",
+      "salary": 80000,
+      "isActive": true
+    },
+    {
+      "id": "040c1a90-b05e-4630-9895-ecbbba2945f4",
+      "firstName": "John",
+      "lastName": "Cena",
+      "email": "john.doe@example.com",
+      "department": "Engineering",
+      "salary": 75000,
+      "isActive": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,22 @@
+{
+  "employees": [
+    {
+      "id": "124",
+      "firstName": "John",
+      "lastName": "Cena",
+      "email": "john.doe@example.com",
+      "department": "Engineering",
+      "salary": 75000,
+      "isActive": true
+    },
+    {
+      "id": "125",
+      "firstName": "Jamie",
+      "lastName": "Weatherfield",
+      "email": "jane.smith@example.com",
+      "department": "Marketing",
+      "salary": 80000,
+      "isActive": true
+    }
+  ]
+}
